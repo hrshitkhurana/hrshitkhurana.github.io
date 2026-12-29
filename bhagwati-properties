@@ -1,1 +1,360 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhagwati Properties | Buy, Sell & Rent Properties in Delhi</title>
+<meta name="description" content="Bhagwati Properties in Raghubir Nagar, Delhi. Find flats, builder floors, houses, plots, commercial properties and rental properties. Loan facility available.">
+<meta name="theme-color" content="#542080">
+
+<style>
+:root {
+  --purple: #542080;
+  --dark: #241035;
+  --light: #f8f4fc;
+  --gold: #e9c477;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family: Arial, sans-serif;
+  color:#292333;
+  line-height:1.6;
+}
+a { text-decoration:none; }
+header {
+  background:var(--dark);
+  color:white;
+  padding:17px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.logo { font-size:23px; font-weight:bold; }
+.logo span { color:var(--gold); }
+nav { display:flex; gap:22px; align-items:center; }
+nav a { color:white; font-size:14px; }
+nav a:hover { color:var(--gold); }
+.call-btn {
+  background:var(--gold);
+  color:#251438;
+  padding:10px 17px;
+  border-radius:5px;
+  font-weight:bold;
+}
+.hero {
+  min-height:590px;
+  display:flex;
+  align-items:center;
+  padding:70px 8%;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(36,16,53,.92),rgba(84,32,128,.60)),
+    url('luxury-homes-for-sale.jpg.jpg') center/cover no-repeat;
+}
+.hero-content { max-width:700px; }
+.hero small {
+  color:var(--gold);
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.hero h1 {
+  font-size:clamp(38px,6vw,65px);
+  line-height:1.12;
+  margin:20px 0;
+}
+.hero p { font-size:18px; margin-bottom:27px; }
+.btn {
+  display:inline-block;
+  padding:13px 24px;
+  border-radius:5px;
+  font-weight:bold;
+  margin:5px 8px 5px 0;
+}
+.btn-gold { background:var(--gold); color:var(--dark); }
+.btn-outline { border:1px solid white; color:white; }
+section { padding:75px 8%; }
+.section-heading { text-align:center; margin-bottom:40px; }
+.section-heading h2 { color:var(--purple); font-size:34px; }
+.section-heading p { color:#777; margin-top:8px; }
+.about { background:var(--light); text-align:center; }
+.about-content { max-width:850px; margin:auto; }
+.about-content p { margin-top:15px; }
+.services {
+  background:var(--purple);
+  color:white;
+  text-align:center;
+}
+.services h2 { color:white; }
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:20px;
+}
+.service-card {
+  background:rgba(255,255,255,.10);
+  padding:28px 15px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:10px;
+}
+.service-card .symbol { font-size:32px; margin-bottom:10px; }
+.service-card h3 { font-size:18px; }
+.properties { background:white; }
+.property-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+.property-card {
+  padding:25px;
+  border-radius:10px;
+  background:var(--light);
+  border-bottom:4px solid var(--purple);
+}
+.property-card h3 { color:var(--purple); margin-bottom:8px; }
+.property-card p { color:#666; font-size:14px; }
+.loan {
+  background:#f1e8fa;
+  text-align:center;
+}
+.loan h2 { color:var(--purple); font-size:32px; }
+.loan p { margin:12px 0 22px; }
+.contact {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+}
+.contact h2 { color:var(--gold); font-size:35px; }
+.contact p { margin:12px 0; }
+.contact-number {
+  font-size:30px;
+  font-weight:bold;
+  color:white;
+  display:block;
+  margin:20px;
+}
+footer {
+  background:#160b22;
+  color:#ccc;
+  text-align:center;
+  padding:22px;
+  font-size:14px;
+}
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  padding:14px 20px;
+  border-radius:40px;
+  font-weight:bold;
+  box-shadow:0 4px 15px #0003;
+  z-index:20;
+}
+@media(max-width:700px) {
+  header { flex-wrap:wrap; gap:12px; }
+  nav { width:100%; gap:15px; overflow-x:auto; padding:5px 0; }
+  nav a { white-space:nowrap; }
+  .hero { min-height:520px; }
+  section { padding:55px 6%; }
+  .contact-number { font-size:25px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BHAGWATI <span>PROPERTIES</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#properties">Properties</a>
+    <a href="#contact">Contact</a>
+    <a class="call-btn" href="tel:+919599612215">Call Now</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <small>YOUR TRUSTED PROPERTY PARTNER</small>
+    <h1>Find Your Dream Property With Us</h1>
+    <p>
+      Bhagwati Properties – Your trusted destination for
+      buying, selling and renting residential and commercial
+      properties in Delhi South West.
+    </p>
+    <a class="btn btn-gold" href="#properties">Explore Properties</a>
+    <a class="btn btn-outline" href="https://wa.me/919599612215">WhatsApp Us</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="section-heading">
+      <h2>Welcome to Bhagwati Properties</h2>
+      <p>Your Property. Our Priority.</p>
+    </div>
+    <p>
+      Located in Raghubir Nagar, Bhagwati Properties deals in
+      property sale, purchase and rental services.
+    </p>
+    <p>
+      Whether you are looking for your dream home, a plot,
+      an office, a shop or an investment opportunity, we are
+      here to help you find the right property.
+    </p>
+    <p><strong>Serving Delhi South West and surrounding areas.</strong></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-heading">
+    <h2>Our Services</h2>
+    <p style="color:#eee">Complete property solutions under one roof</p>
+  </div>
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="symbol">🏠</div>
+      <h3>Property Sale</h3>
+      <p>Find buyers for your property.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🔑</div>
+      <h3>Property Purchase</h3>
+      <p>Find a property that suits your needs.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🤝</div>
+      <h3>Property Rent</h3>
+      <p>Residential and commercial rentals.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">💰</div>
+      <h3>Loan Facility</h3>
+      <p>Loan facility available. Contact us for details.</p>
+    </div>
+  </div>
+</section>
+
+<section class="properties" id="properties">
+  <div class="section-heading">
+    <h2>Residential Properties</h2>
+    <p>Properties in Delhi South West</p>
+  </div>
+  <div class="property-grid">
+    <div class="property-card">
+      <h3>🏢 Flats</h3>
+      <p>Residential flats for sale and rent.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏡 Builder Floors</h3>
+      <p>Quality builder floors for your family.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏠 Independent Houses</h3>
+      <p>Independent homes for sale and purchase.</p>
+    </div>
+    <div class="property-card">
+      <h3>📍 Residential Plots</h3>
+      <p>Plots in Delhi South West.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏙️ Studio Apartments / 1 RK</h3>
+      <p>Compact homes for convenient living.</p>
+    </div>
+    <div class="property-card">
+      <h3>🌳 Farm Houses</h3>
+      <p>Farm houses and spacious properties.</p>
+    </div>
+  </div>
+</section>
+
+<section class="properties" style="background:#f8f4fc">
+  <div class="section-heading">
+    <h2>Commercial Properties</h2>
+    <p>Find the right space for your business</p>
+  </div>
+  <div class="property-grid">
+    <div class="property-card">
+      <h3>🏢 Ready to Move Offices</h3>
+      <p>Office spaces ready for occupation.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏗️ Bare Shell Offices</h3>
+      <p>Customizable office spaces.</p>
+    </div>
+    <div class="property-card">
+      <h3>💻 Co-working Offices</h3>
+      <p>Flexible shared office spaces.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏬 Shops</h3>
+      <p>Retail spaces for your business.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏭 Factories</h3>
+      <p>Industrial factory properties.</p>
+    </div>
+    <div class="property-card">
+      <h3>📦 Warehouses</h3>
+      <p>Storage and warehouse spaces.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏪 Showrooms</h3>
+      <p>Commercial showroom properties.</p>
+    </div>
+    <div class="property-card">
+      <h3>🏗️ Industrial Lands / Plots</h3>
+      <p>Industrial land and plots.</p>
+    </div>
+    <div class="property-card">
+      <h3>🌾 Agricultural / Farm Land</h3>
+      <p>Agricultural land opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<section class="loan">
+  <h2>Need Financial Assistance?</h2>
+  <p>Loan facility available. Contact Bhagwati Properties for more information.</p>
+  <a class="btn btn-gold" href="tel:+919599612215">Enquire Now</a>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Bhagwati Properties</h2>
+  <p>Looking to buy, sell or rent a property?</p>
+  <p>We are here to help you!</p>
+  <p>📍 Location: Raghubir Nagar, Delhi</p>
+  <a class="contact-number" href="tel:+919599612215">9599612215</a>
+  <p>Call us for property enquiries and assistance.</p>
+  <a class="btn btn-gold" href="tel:+919599612215">Call Now</a>
+  <a class="btn" style="background:#25D366;color:white"
+     href="https://wa.me/919599612215">WhatsApp Now</a>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Bhagwati Properties. All Rights Reserved.</p>
+  <p>Raghubir Nagar | Delhi</p>
+  <p>Buy • Sell • Rent</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919599612215">
+  WhatsApp
+</a>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
